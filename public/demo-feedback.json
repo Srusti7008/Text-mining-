@@ -1,0 +1,14 @@
+[
+  { "date": "2025-05-01", "rating": 5, "text": "Amazing support team, very helpful and quick to respond. Love the new dashboard." },
+  { "date": "2025-05-02", "rating": 2, "text": "The app is slow during checkout and I encountered several bugs." },
+  { "date": "2025-05-03", "rating": 4, "text": "Great experience overall. Easy to use and friendly design." },
+  { "date": "2025-05-04", "rating": 1, "text": "Terrible customer service. My issue was ignored for days." },
+  { "date": "2025-05-05", "rating": 3, "text": "The features are nice but performance could be better." },
+  { "date": "2025-05-06", "rating": 5, "text": "Fantastic! Fast delivery and perfect packaging. Highly recommend." },
+  { "date": "2025-05-08", "rating": 2, "text": "Checkout broke twice, really frustrating and the app crashed." },
+  { "date": "2025-05-10", "rating": 4, "text": "Support was friendly and solved my problem quickly." },
+  { "date": "2025-05-11", "rating": 3, "text": "Good, but there are small issues with the login flow." },
+  { "date": "2025-05-12", "rating": 5, "text": "Excellent features and the team is very helpful." },
+  { "date": "2025-05-13", "rating": 1, "text": "Worst experience. The app is broken and the response was rude." },
+  { "date": "2025-05-14", "rating": 4, "text": "Nice improvements and the performance seems better now." }
+]
